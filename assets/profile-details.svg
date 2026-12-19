@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="622" viewBox="0 0 880 622">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="660" viewBox="0 0 880 660">
   <title>About, tech stack, and selected projects</title>
   <g font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif">
     <rect x="1" y="1" width="878" height="205" rx="18" fill="#141416" stroke="#4B422D"/>
@@ -27,18 +27,22 @@
       <text x="470" y="417">Claude Code · Codex · MCP</text>
     </g>
 
-    <rect x="1" y="470" width="878" height="151" rx="18" fill="#141416" stroke="#4B422D"/>
+    <rect x="1" y="470" width="878" height="189" rx="18" fill="#141416" stroke="#4B422D"/>
     <text x="36" y="510" font-size="23" font-weight="500" fill="#F4F2EE">Selected projects</text>
-    <path d="M36 526H844 M440 545V600" stroke="#37342C"/>
-    <g font-size="17" font-weight="500" fill="#E9B949">
-      <text x="36" y="554">Scientific Publications</text>
-      <text x="470" y="554">Hospital ER Simulation</text>
+    <path d="M36 526H844 M440 545V636" stroke="#37342C"/>
+    <g font-size="18" font-weight="500" fill="#E9B949">
+      <text x="36" y="555">Kuntur</text>
+      <text x="470" y="555">GPC — Scientific Publications</text>
     </g>
-    <g font-size="14.5" fill="#A7A5A1">
-      <text x="36" y="576">Editorial workflows and peer review.</text>
-      <text x="36" y="595">Django · Angular · PostgreSQL</text>
-      <text x="470" y="576">Patient flow and emergency care queues.</text>
-      <text x="470" y="595">Python · Simulation</text>
+    <circle cx="117" cy="550" r="3.5" fill="#E9B949"/>
+    <text x="128" y="554" font-size="12" fill="#E9B949">in development</text>
+    <g font-size="15" fill="#A7A5A1">
+      <text x="36" y="580">Digital catalogs and product management</text>
+      <text x="36" y="600">for small businesses.</text>
+      <text x="36" y="628" fill="#D5D2CC">Django · DRF · Angular</text>
+      <text x="470" y="580">Scientific publishing, peer review and</text>
+      <text x="470" y="600">editorial workflows.</text>
+      <text x="470" y="628" fill="#D5D2CC">Django · Angular · PostgreSQL · Nginx</text>
     </g>
   </g>
 </svg>
