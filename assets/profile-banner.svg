@@ -1,45 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="358" viewBox="0 0 880 358" role="img" aria-labelledby="title desc">
-  <title id="title">Hey, soy Jostin.</title>
-  <desc id="desc">Backend, desarrollo web e IA. Ahora construyendo Kuntur, un SaaS de catálogos digitales. Uso Python, Django, Angular, Java, PostgreSQL, Docker, Linux, Claude Code, Codex y MCP.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="466" viewBox="0 0 880 466" role="img" aria-labelledby="title desc">
+  <title id="title">Jostin Vasquez</title>
+  <desc id="desc">Computer Engineering student at Universidad Nacional de Loja. I work on web projects, mostly backend, and experiment with AI. Currently building Kuntur, a digital catalog platform for small businesses. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, PostgreSQL, MySQL, Linux, Git, Docker, Nginx, Claude Code, Codex and MCP.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#0a0a0b"/>
       <stop offset="1" stop-color="#141416"/>
     </linearGradient>
-    <clipPath id="panel"><rect width="880" height="358" rx="18"/></clipPath>
+    <clipPath id="hero"><rect width="880" height="254" rx="17"/></clipPath>
   </defs>
-  <g clip-path="url(#panel)">
-    <rect width="880" height="358" fill="url(#bg)"/>
-    <rect x="0.75" y="0.75" width="878.5" height="356.5" rx="17.25" fill="none" stroke="#e9b949" stroke-opacity=".45" stroke-width="1.5"/>
-    <g fill="none" stroke="#e9b949" stroke-opacity=".14">
+  <g clip-path="url(#hero)">
+    <rect width="880" height="254" fill="url(#bg)"/>
+    <rect x=".75" y=".75" width="878.5" height="252.5" rx="16.25" fill="none" stroke="#e9b949" stroke-opacity=".45" stroke-width="1.5"/>
+    <g fill="none" stroke="#e9b949" stroke-opacity=".11">
       <ellipse cx="840" cy="78" rx="170" ry="49" transform="rotate(-35 840 78)"/>
       <ellipse cx="840" cy="78" rx="189" ry="62" transform="rotate(-35 840 78)"/>
       <ellipse cx="840" cy="78" rx="208" ry="75" transform="rotate(-35 840 78)"/>
       <ellipse cx="840" cy="78" rx="228" ry="91" transform="rotate(-35 840 78)"/>
     </g>
     <g font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace">
-      <text x="30" y="37" fill="#e9b949" font-size="14" letter-spacing="1.5">@jxvasquez</text>
-      <text x="850" y="37" text-anchor="end" fill="#a39e93" font-size="13" letter-spacing="1">LOJA, EC</text>
+      <text x="30" y="35" fill="#e9b949" font-size="14" letter-spacing="1.5">@jxvasquez</text>
+      <text x="850" y="35" text-anchor="end" fill="#a39e93" font-size="13" letter-spacing="1">LOJA, EC</text>
     </g>
-    <text x="28" y="104" fill="#f4f1ea" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="55" letter-spacing="-2">Hey, soy <tspan fill="#e9b949" font-style="italic">Jostin.</tspan></text>
-    <text x="31" y="143" fill="#a39e93" font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="19">Backend · desarrollo web · IA</text>
-    <path d="M30 166H850" stroke="#e9b949" stroke-opacity=".23"/>
-    <g>
-      <rect x="22" y="183" width="355" height="151" rx="12" fill="#141416" stroke="#e9b949" stroke-opacity=".27"/>
-      <rect x="22" y="183" width="4" height="151" rx="2" fill="#e9b949"/>
-      <text x="39" y="209" fill="#e9b949" font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="14" letter-spacing="1.5">AHORA</text>
-      <text x="39" y="251" fill="#f4f1ea" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="35">Kuntur</text>
-      <text x="40" y="276" fill="#a39e93" font-family="Arial, sans-serif" font-size="18">SaaS de catálogos digitales.</text>
-      <circle cx="46" cy="310" r="4.5" fill="#e9b949"/>
-      <text x="59" y="315" fill="#e9b949" font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="13">en desarrollo</text>
+    <text x="28" y="93" fill="#f4f1ea" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="55" letter-spacing="-2">Jostin <tspan fill="#e9b949" font-style="italic">Vasquez</tspan></text>
+    <g font-family="Inter, Arial, sans-serif" font-size="20" fill="#f4f1ea">
+      <text x="31" y="131">I'm a Computer Engineering student at Universidad Nacional de Loja.</text>
+      <text x="31" y="157" fill="#a39e93">I work on web projects, mostly backend, and experiment with AI.</text>
     </g>
-    <g>
-      <rect x="391" y="183" width="467" height="151" rx="12" fill="#141416" stroke="#e9b949" stroke-opacity=".27"/>
-      <text x="409" y="209" fill="#e9b949" font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="14" letter-spacing="1.5">MI STACK</text>
-      <g font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="18">
-        <text x="409" y="242" fill="#f4f1ea">Python · Django · Angular · Java</text>
-        <text x="409" y="273" fill="#f4f1ea">PostgreSQL · Docker · Linux</text>
-        <text x="409" y="304" fill="#e9b949">Claude Code · Codex · MCP</text>
+    <rect x="24" y="180" width="832" height="52" rx="9" fill="#141416" stroke="#e9b949" stroke-opacity=".25"/>
+    <rect x="24" y="180" width="3" height="52" rx="1.5" fill="#e9b949"/>
+    <text x="40" y="200" fill="#e9b949" font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" letter-spacing="1">CURRENTLY BUILDING</text>
+    <text x="40" y="221" fill="#f4f1ea" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="21">Kuntur</text>
+    <text x="189" y="211" fill="#a39e93" font-family="Arial, sans-serif" font-size="17">Digital catalogs for small businesses.</text>
+    <circle cx="714" cy="206" r="4" fill="#e9b949"/>
+    <text x="727" y="211" fill="#e9b949" font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace" font-size="12">in development</text>
+  </g>
+  <g transform="translate(0 270)">
+    <rect x=".75" y=".75" width="878.5" height="194.5" rx="16.25" fill="#141416" stroke="#e9b949" stroke-opacity=".38" stroke-width="1.5"/>
+    <text x="30" y="36" fill="#f4f1ea" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', serif" font-size="29">Tech stack</text>
+    <path d="M30 49H850" stroke="#e9b949" stroke-opacity=".24"/>
+    <path d="M444 65V175" stroke="#e9b949" stroke-opacity=".17"/>
+    <g font-family="ui-monospace, 'DejaVu Sans Mono', Consolas, monospace">
+      <g fill="#e9b949" font-size="12.5" letter-spacing="1">
+        <text x="30" y="75">BACKEND</text>
+        <text x="470" y="75">DATA &amp; TOOLS</text>
+        <text x="30" y="139">FRONTEND</text>
+        <text x="470" y="139">AI-ASSISTED DEVELOPMENT</text>
+      </g>
+      <g fill="#f4f1ea" font-size="16">
+        <text x="30" y="99">Python · Django · DRF · Java</text>
+        <text x="30" y="119">Spring Boot</text>
+        <text x="470" y="99">PostgreSQL · MySQL · Docker</text>
+        <text x="470" y="119">Linux · Git · Nginx</text>
+        <text x="30" y="164">Angular · TypeScript · HTML/CSS</text>
+        <text x="470" y="164">Claude Code · Codex · MCP</text>
       </g>
     </g>
   </g>
