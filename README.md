@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Hey, soy Jostin. Backend, desarrollo web e IA. Ahora: Kuntur, SaaS de catálogos digitales. Stack: Python, Django, Angular, Java, PostgreSQL, Docker, Linux, Claude Code, Codex y MCP." width="880">
+  <img src="assets/profile-banner.svg" alt="Jostin Vasquez. Backend, desarrollo web e IA. Ahora: Kuntur, SaaS de catálogos digitales. Stack: Python, Django, Angular, Java, PostgreSQL, Docker, Linux, Claude Code, Codex y MCP." width="880">
 </p>
 
 <p align="center">
