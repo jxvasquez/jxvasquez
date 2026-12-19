@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="570" viewBox="0 0 880 570" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="654" viewBox="0 0 880 654" role="img" aria-labelledby="title desc">
   <title id="title">Jostin Vasquez</title>
-  <desc id="desc">Computer Engineering student at Universidad Nacional de Loja. I work on web projects, mostly backend, and experiment with AI. Currently building Kuntur, digital catalogs for small businesses. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP.</desc>
+  <desc id="desc">I'm a Computer Engineering student at Universidad Nacional de Loja. I enjoy building web apps and exploring how APIs, databases, and interfaces work together. Lately, I've been experimenting with AI-assisted development. Most of my repositories are university projects or small experiments of my own. Currently building Kuntur. A SaaS platform for small businesses to manage products and share digital catalogs. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#0a0a0b"/>
@@ -8,7 +8,7 @@
     </linearGradient>
   </defs>
   <g font-family="Inter, 'Avenir Next', 'Segoe UI', 'Noto Sans', Arial, sans-serif">
-    <rect x=".5" y=".5" width="879" height="295" rx="16" fill="url(#bg)" stroke="#e9b949" stroke-opacity=".30"/>
+    <rect x=".5" y=".5" width="879" height="379" rx="16" fill="url(#bg)" stroke="#e9b949" stroke-opacity=".30"/>
     <g font-size="12" letter-spacing="1.3">
       <text x="36" y="37" fill="#e9b949" font-weight="500">@jxvasquez</text>
       <text x="844" y="37" text-anchor="end" fill="#a39e93">LOJA, EC</text>
@@ -16,17 +16,21 @@
     <text x="34" y="102" fill="#f4f1ea" font-size="42" font-weight="500" letter-spacing="-1.5">Jostin Vasquez</text>
     <g font-size="17.5" font-weight="400">
       <text x="36" y="148" fill="#f4f1ea">I'm a Computer Engineering student at Universidad Nacional de Loja.</text>
-      <text x="36" y="178" fill="#a39e93">I work on web projects, mostly backend, and experiment with AI.</text>
+      <text x="36" y="178" fill="#f4f1ea">I enjoy building web apps and exploring how APIs, databases, and interfaces</text>
+      <text x="36" y="208" fill="#f4f1ea">work together. Lately, I've been experimenting with AI-assisted development.</text>
+      <text x="36" y="245" fill="#a39e93">Most of my repositories are university projects or small experiments of my own.</text>
     </g>
-    <rect x="28" y="211" width="824" height="61" rx="10" fill="#141416" stroke="#e9b949" stroke-opacity=".18"/>
-    <rect x="28" y="211" width="3" height="61" rx="1.5" fill="#e9b949"/>
-    <text x="46" y="232" fill="#e9b949" font-size="11" font-weight="500" letter-spacing="1">CURRENTLY BUILDING</text>
-    <text x="46" y="254" fill="#f4f1ea" font-size="20" font-weight="500" letter-spacing="-.3">Kuntur</text>
-    <text x="212" y="246" fill="#a39e93" font-size="16">Digital catalogs for small businesses.</text>
-    <circle cx="711" cy="240" r="3.5" fill="#e9b949"/>
-    <text x="723" y="245" fill="#e9b949" font-size="12">in development</text>
-
-    <g transform="translate(0 318)">
+    <rect x="28" y="278" width="824" height="75" rx="10" fill="#141416" stroke="#e9b949" stroke-opacity=".18"/>
+    <rect x="28" y="278" width="3" height="75" rx="1.5" fill="#e9b949"/>
+    <text x="46" y="302" fill="#e9b949" font-size="11" font-weight="500" letter-spacing="1">CURRENTLY BUILDING</text>
+    <text x="46" y="331" fill="#f4f1ea" font-size="20" font-weight="500" letter-spacing="-.3">Kuntur</text>
+    <g fill="#a39e93" font-size="16">
+      <text x="212" y="311">A SaaS platform for small businesses to manage</text>
+      <text x="212" y="334">products and share digital catalogs.</text>
+    </g>
+    <circle cx="711" cy="315" r="3.5" fill="#e9b949"/>
+    <text x="723" y="320" fill="#e9b949" font-size="12">in development</text>
+    <g transform="translate(0 402)">
       <rect x=".5" y=".5" width="879" height="251" rx="16" fill="#141416" stroke="#e9b949" stroke-opacity=".30"/>
       <text x="36" y="40" fill="#f4f1ea" font-size="23" font-weight="500" letter-spacing="-.45">Tech stack</text>
       <path d="M36 59H844" stroke="#e9b949" stroke-opacity=".17"/>
