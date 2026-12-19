@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/0ea30a78837c3acd0980344376b70bdc675f4009/assets/profile-banner.svg" alt="Jostin Vasquez. I'm a Computer Engineering student at Universidad Nacional de Loja. I work on web projects, mostly backend, and experiment with AI. Currently building Kuntur, a digital catalog platform for small businesses. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP." width="880">
+  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/bb34df72ea09de58445e5ab02db64f33147b02a4/assets/profile-banner.svg" alt="Jostin Vasquez. I'm a Computer Engineering student at Universidad Nacional de Loja. I enjoy building web apps and exploring how APIs, databases, and interfaces work together. Lately, I've been experimenting with AI-assisted development. Most of my repositories are university projects or small experiments of my own. Currently building Kuntur. A SaaS platform for small businesses to manage products and share digital catalogs. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP." width="880">
 </p>
 
 <p align="center">
