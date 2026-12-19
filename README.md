@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/7f5e0197f0d2299881f6ee40e05b5bab96b7f6a0/assets/profile-header.svg" alt="Jostin Vasquez — Computer Engineering, backend and web development. Currently building Kuntur, a SaaS platform for small businesses to manage products and share digital catalogs." width="880">
+  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/10fbea96d46bd3a9aae39dc375dc65d59f95b9e4/assets/profile-header.svg" alt="Jostin Vasquez — Computer Engineering, backend and web development." width="880">
 </p>
 
 <p align="center">
@@ -11,11 +11,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/4aa60c8d8fd9a092d729c906cf5bbba83107ca29/assets/profile-details.svg" alt="About: I'm a Computer Engineering student at Universidad Nacional de Loja. My interests lie in backend development, APIs and web applications. I work on academic and personal projects to understand how software systems are built, while exploring AI-assisted development and automation. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP. Selected projects: Scientific Publications — editorial workflows and peer review; Hospital ER Simulation — patient flow and emergency care queues." width="880">
+  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/e64fb6350080549ceee4c6eea55da278a23df00f/assets/profile-details.svg" alt="About: I'm a Computer Engineering student at Universidad Nacional de Loja. My interests lie in backend development, APIs and web applications. I work on academic and personal projects to understand how software systems are built, while exploring AI-assisted development and automation. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP. Selected projects: Kuntur (in development) — digital catalogs and product management for small businesses, Django, DRF and Angular; GPC — Scientific Publications, editorial workflows and peer review, Django, Angular, PostgreSQL and Nginx." width="880">
 </p>
 
 <p align="center">
-  <a href="https://github.com/jxvasquez/Gestion_Publicaciones_Cientificas"><img src="https://img.shields.io/badge/Scientific_Publications-141416?style=for-the-badge&amp;logo=github&amp;logoColor=E9B949" alt="Scientific Publications repository"></a>
-  &nbsp;
-  <a href="https://github.com/jxvasquez/Simulacion"><img src="https://img.shields.io/badge/Hospital_ER_Simulation-141416?style=for-the-badge&amp;logo=github&amp;logoColor=E9B949" alt="Hospital ER Simulation repository"></a>
+  <a href="https://github.com/jxvasquez/Gestion_Publicaciones_Cientificas"><img src="https://img.shields.io/badge/GPC_·_Scientific_Publications-141416?style=for-the-badge&amp;logo=github&amp;logoColor=E9B949" alt="Scientific Publications repository"></a>
 </p>
