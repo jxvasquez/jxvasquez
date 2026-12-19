@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="622" viewBox="0 0 880 622">
+  <title>About, tech stack, and selected projects</title>
+  <g font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <rect x="1" y="1" width="878" height="205" rx="18" fill="#141416" stroke="#4B422D"/>
+    <text x="36" y="42" font-size="23" font-weight="500" fill="#F4F2EE">About</text>
+    <path d="M36 58H844" stroke="#37342C"/>
+    <text x="36" y="88" font-size="17" fill="#E5E3DF">I'm a Computer Engineering student at Universidad Nacional de Loja.</text>
+    <text x="36" y="116" font-size="17" fill="#E5E3DF">My interests lie in backend development, APIs and web applications.</text>
+    <text x="36" y="150" font-size="17" fill="#A7A5A1">I work on academic and personal projects to understand how software systems</text>
+    <text x="36" y="176" font-size="17" fill="#A7A5A1">are built, while exploring AI-assisted development and automation.</text>
+
+    <rect x="1" y="225" width="878" height="226" rx="18" fill="#141416" stroke="#4B422D"/>
+    <text x="36" y="265" font-size="23" font-weight="500" fill="#F4F2EE">Tech stack</text>
+    <path d="M36 281H844 M440 300V426" stroke="#37342C"/>
+    <g font-size="11.5" font-weight="500" letter-spacing="1.05" fill="#E9B949">
+      <text x="36" y="309">BACKEND</text>
+      <text x="36" y="391">FRONTEND</text>
+      <text x="470" y="309">DATA &amp; TOOLS</text>
+      <text x="470" y="391">AI-ASSISTED DEVELOPMENT</text>
+    </g>
+    <g font-size="17" fill="#E5E3DF">
+      <text x="36" y="335">Python · Django · DRF</text>
+      <text x="36" y="359">Java · Spring Boot</text>
+      <text x="36" y="417">Angular · TypeScript · HTML/CSS</text>
+      <text x="470" y="335">PostgreSQL · MySQL · Docker</text>
+      <text x="470" y="359">Linux · Git · Nginx</text>
+      <text x="470" y="417">Claude Code · Codex · MCP</text>
+    </g>
+
+    <rect x="1" y="470" width="878" height="151" rx="18" fill="#141416" stroke="#4B422D"/>
+    <text x="36" y="510" font-size="23" font-weight="500" fill="#F4F2EE">Selected projects</text>
+    <path d="M36 526H844 M440 545V600" stroke="#37342C"/>
+    <g font-size="17" font-weight="500" fill="#E9B949">
+      <text x="36" y="554">Scientific Publications</text>
+      <text x="470" y="554">Hospital ER Simulation</text>
+    </g>
+    <g font-size="14.5" fill="#A7A5A1">
+      <text x="36" y="576">Editorial workflows and peer review.</text>
+      <text x="36" y="595">Django · Angular · PostgreSQL</text>
+      <text x="470" y="576">Patient flow and emergency care queues.</text>
+      <text x="470" y="595">Python · Simulation</text>
+    </g>
+  </g>
+</svg>
