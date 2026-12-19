@@ -1,35 +1,52 @@
-# Hola, soy Jostin Vasquez 👋
+![Jostin Vasquez — Desarrollo de software e IA, Loja, Ecuador](assets/profile-banner.svg)
 
-**Estudiante de Ingeniería en Computación | Desarrollo backend y aplicaciones web | IA aplicada**
+<p align="center">
+  <a href="https://www.linkedin.com/in/jostin-vasquez-ba7418372/"><strong>LinkedIn ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jxvasquez?tab=repositories"><strong>Mis repositorios ↗</strong></a>
+</p>
 
-Estudio en la Universidad Nacional de Loja, Ecuador. Me interesa construir aplicaciones web, trabajar con APIs y explorar cómo integrar la inteligencia artificial en soluciones de software.
+## Un poco sobre mí
 
-Actualmente desarrollo proyectos personales y académicos, fortaleciendo mis conocimientos de arquitectura, bases de datos y desarrollo asistido por IA.
+¡Hola! Soy Jostin, estudiante de Ingeniería en Computación en la Universidad Nacional de Loja. Me gusta aprender construyendo cosas y, últimamente, la inteligencia artificial se ha convertido en una parte importante de mi forma de desarrollar software.
 
-## Tecnologías con las que he trabajado
+Me interesa especialmente el backend: desde diseñar una API hasta entender cómo encajan los datos, la lógica y la interfaz. Estoy fortaleciendo mis fundamentos mientras trabajo en proyectos académicos y personales.
 
-- **Backend:** Python, Django, Django REST Framework, Java y Spring Boot.
-- **Frontend:** Angular, TypeScript, HTML y CSS.
-- **Bases de datos:** PostgreSQL, MySQL, MariaDB y MongoDB.
-- **Herramientas e infraestructura:** Git, GitHub, Linux, Docker, Docker Compose y Nginx.
-- **Desarrollo asistido por IA:** Claude Code, Codex y MCP.
+## En qué estoy trabajando
 
-## Proyectos destacados
+### Kuntur
 
-| Proyecto | Descripción |
-| --- | --- |
-| **Kuntur** | Proyecto personal en desarrollo: plataforma SaaS multi-tenant para gestionar catálogos digitales. Django, DRF y Angular. |
-| [**Gestión de publicaciones científicas**](https://github.com/jxvasquez/Gestion_Publicaciones_Cientificas) | Proyecto académico colaborativo para gestionar manuscritos, revisión por pares y decisiones editoriales. Angular, Django, PostgreSQL, Docker Compose y Nginx. |
-| [**SysSupplementsGym**](https://github.com/jxvasquez/suplementosshop) | Aplicación web de comercio electrónico con Java, Spring Boot, Angular y MySQL, que integra un chatbot RAG con FastAPI, LangChain y ChromaDB. |
+Mi proyecto personal: un SaaS para que pequeños negocios puedan gestionar y compartir sus catálogos digitales. Estoy construyendo una plataforma multi-tenant con Django, Django REST Framework, Angular y PostgreSQL.
 
-## Objetivos
+`En desarrollo` · `Repositorio privado`
 
-- Fortalecer mis fundamentos de ingeniería de software y desarrollo backend.
-- Mejorar mis habilidades en integración de IA, pruebas y despliegue de aplicaciones.
-- Colaborar en proyectos reales y encontrar mi primera oportunidad profesional en desarrollo de software.
+## Algunos proyectos de la universidad
 
-## Contacto
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jxvasquez/Gestion_Publicaciones_Cientificas">Gestión de publicaciones científicas ↗</a></h3>
+      <p>Proyecto colaborativo para gestionar manuscritos, revisiones y decisiones editoriales.</p>
+      <p><sub><strong>Django · Angular · PostgreSQL · Docker · Nginx</strong></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/jxvasquez/suplementosshop">SysSupplementsGym ↗</a></h3>
+      <p>Tienda web de suplementos con inventario, lógica de negocio y un chatbot RAG.</p>
+      <p><sub><strong>Spring Boot · Angular · MySQL · FastAPI · LangChain · ChromaDB</strong></sub></p>
+    </td>
+  </tr>
+</table>
 
-Estoy abierto a oportunidades junior y pasantías en desarrollo de software.
+## Mi caja de herramientas
 
-[LinkedIn](https://www.linkedin.com/in/jostin-vasquez-ba7418372/) · [Repositorios públicos](https://github.com/jxvasquez?tab=repositories)
+| Área | Tecnologías con las que he trabajado |
+| :--- | :--- |
+| Backend | `Python` `Django` `DRF` `Java` `Spring Boot` |
+| Frontend | `Angular` `TypeScript` `HTML` `CSS` |
+| Datos | `PostgreSQL` `MySQL` `MariaDB` `MongoDB` |
+| Entorno | `Linux` `Git` `GitHub` `Docker` `Docker Compose` `Nginx` |
+| IA | `Claude Code` `Codex` `MCP` |
+
+---
+
+Estoy buscando mi primera oportunidad en desarrollo de software, ya sea una pasantía o un puesto junior. Si tienes un proyecto en el que pueda aprender y aportar, [hablemos por LinkedIn](https://www.linkedin.com/in/jostin-vasquez-ba7418372/).
