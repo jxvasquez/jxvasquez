@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/c08eef3b5682d2a9fbdb861675e81aca988bdd30/assets/profile-banner.svg" alt="Jostin Vasquez. I'm a Computer Engineering student at Universidad Nacional de Loja. I work on web projects, mostly backend, and experiment with AI. Currently building Kuntur, a digital catalog platform for small businesses. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP." width="880">
+  <img src="https://raw.githubusercontent.com/jxvasquez/jxvasquez/0ea30a78837c3acd0980344376b70bdc675f4009/assets/profile-banner.svg" alt="Jostin Vasquez. I'm a Computer Engineering student at Universidad Nacional de Loja. I work on web projects, mostly backend, and experiment with AI. Currently building Kuntur, a digital catalog platform for small businesses. Tech stack: Python, Django, DRF, Java, Spring Boot, Angular, TypeScript, HTML/CSS, PostgreSQL, MySQL, Docker, Linux, Git, Nginx, Claude Code, Codex and MCP." width="880">
 </p>
 
 <p align="center">
